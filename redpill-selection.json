@@ -23,6 +23,10 @@
     "z-ai/glm-5.3",
     "phala/qwen3.8-27b-uncensored",
     "phala/deepseek-v4.1-flash-1017-uncensored",
+    "deepseek/deepseek-v4.1-flash-1214",
+    "phala/deepseek-v4.1-flash-1214-uncensored",
+    "deepseek/deepseek-flash-latest",
+    "phala/deepseek-flash-uncensored-latest",
     "qwen/qwen-2.5-7b-instruct",
     "qwen/qwen3.6-27b",
     "moonshotai/kimi-k3",
@@ -46,7 +50,7 @@
     "z-ai/glm-ocr"
   ],
   "aliases": {
-    "deepseek-v4.1-flash-uncensored": "phala/deepseek-v4.1-flash-1017-uncensored"
+    "deepseek-v4.1-flash-uncensored": "phala/deepseek-flash-uncensored-latest"
   },
   "extraCategories": {
     "openai/gpt-6.1-sol": [
