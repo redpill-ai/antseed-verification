@@ -15,6 +15,7 @@
     "openai/gpt-5.6-luna",
     "qwen/qwen3.8-27b",
     "moonshotai/kimi-k3.1-pro",
+    "phala/kimi-k3.1-pro-uncensored",
     "deepseek/deepseek-v4.1-flash-1017",
     "tencent/hy3",
     "deepseek/deepseek-v4.1-flash",
